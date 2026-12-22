@@ -1,0 +1,16 @@
+BEWONERSWIJZER BLADEL - INSTALLATIEKLAAR ALS PWA
+
+Dit is een Progressive Web App (PWA): inwoners kunnen de app via Chrome op Android installeren ZONDER Android Studio, zodra de bestanden op een HTTPS-website staan.
+
+PUBLICEREN, bijvoorbeeld via GitHub Pages:
+1. Maak op GitHub een openbare repository (bijv. bewonerswijzer-bladel).
+2. Upload ALLE bestanden in deze ZIP naar de hoofdmap van die repository (zonder extra bovenliggende map).
+3. Ga naar Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save.
+4. Open de HTTPS-link van je gepubliceerde site op je Android-telefoon in Chrome.
+5. Kies in het Chrome-menu: App installeren (of Toevoegen aan startscherm, afhankelijk van browser).
+
+Dit pakket is nog NIET online gezet. Direct openen van index.html als bestand activeert geen volledige PWA-installatie.
+De hoofdinformatie werkt na installatie offline. Externe bladel.nl-links vereisen internet.
+De app is onafhankelijk, heeft geen pushmeldingen en wordt niet automatisch bijgewerkt met gemeente-informatie.
+Controleer veranderingen via de officiële bronsites.
+Visual in this file was generated with Microsoft Copilot.

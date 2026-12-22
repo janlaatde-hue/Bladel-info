@@ -1,0 +1,25 @@
+{
+  "name": "Bewonerswijzer Bladel",
+  "short_name": "Bladel Wijzer",
+  "description": "Onafhankelijke gids met praktische informatie voor inwoners van gemeente Bladel",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f6f2",
+  "theme_color": "#176456",
+  "lang": "nl-NL",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
